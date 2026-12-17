@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| **Name** | _your full name_ |
-| **Nickname** | _your nickname_ |
-| **Student ID** | _6xxxxxxxx_ |
+| **Name** | _Phoomrapee Chawee_ |
+| **Nickname** | _Poom_ |
+| **Student ID** | _692115035_ |
 | **Section** | 701 |
 
 ## How to run
@@ -22,7 +22,7 @@ npm start        # http://localhost:3000   (stop with Ctrl + C)
 | Request | Answer |
 |---|---|
 | `GET /api/shop` | 200, the shop |
-| _add one row for each of your routes_ | |
+| `GET /api/menu` | 200 |
 
 ## Screenshot
 
@@ -32,8 +32,8 @@ _Order two items on your page and take a screenshot: save it as `screenshot.png`
 
 ## What I learned today
 
-_Write 2–3 sentences in your own words: what is the difference between 400 and 404? Why are your orders gone after a restart?_
+I learned how to install packages with `npm` and understand `package.json`.
 
 ## AI-use statement
 
-_Did you use an AI tool in this lab? If yes, which one and for what. If no, write "No AI tools used."_
+I used Gemini to help explain error messages and structure line by line.
