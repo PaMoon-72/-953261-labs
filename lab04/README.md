@@ -21,8 +21,14 @@ npm start        # http://localhost:3000   (stop with Ctrl + C)
 
 | Request | Answer |
 |---|---|
+| `GET /api/hello` | 200 |
 | `GET /api/shop` | 200, the shop |
 | `GET /api/menu` | 200 |
+| `GET /api/menu/:id` | 200, 404 |
+| `GET /api/orders` | 200 |
+| `POST /api/orders` | 201, 404 |
+| `DELETE /api/orders/:id` | 204, 404 |
+| `ALL /api/*` | 404 |
 
 ## Screenshot
 
